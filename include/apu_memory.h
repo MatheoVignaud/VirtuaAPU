@@ -15,6 +15,7 @@ enum {
 typedef struct VirtuaAPUMemory {
     uint8_t mode;
     uint32_t sample_rate;
+    uint32_t fifo_sample_rate;
     bool double_speed;
 } VirtuaAPUMemory;
 
